@@ -66,8 +66,4 @@
 
 ---
 
-### 🧭 Fun Fact
-
-> I'm on a mission to **bridge Biomedical Engineering with Machine Learning** — one impactful, human-centered project at a time 🚀
-
 <!-- Badges, GitHub stats, streaks, or profile views counter can be added here -->
