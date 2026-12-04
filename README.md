@@ -6,14 +6,14 @@
 </p>
 
 <p align="center">
-  <a href="https://shadmanrahman.site/"><img src="assets/header.svg" width="840" alt="Shadman Rahman. Limitless curiosity. Infinite possibilities. Biomedical AI, Machine Learning, and Intelligent Systems."></a>
+  <a href="https://shadmanrahman.site/"><img src="assets/hero/limitless-name.svg" width="840" alt="Shadman Rahman. Limitless curiosity. Infinite possibilities. Biomedical AI, Machine Learning, and Intelligent Systems."></a>
 </p>
 
 <p align="center">
-  <a href="https://shadmanrahman.site/"><img src="assets/badges/portfolio.svg" width="105" height="30" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/shadman-rahman-offical17/"><img src="assets/badges/linkedin.svg" width="100" height="30" alt="LinkedIn"></a>
-  <a href="https://www.kaggle.com/shadmanrahman1"><img src="assets/badges/kaggle.svg" width="90" height="30" alt="Kaggle"></a>
-  <a href="mailto:official.shadmanrahman@gmail.com"><img src="assets/badges/email.svg" width="81" height="30" alt="Email"></a>
+  <a href="https://shadmanrahman.site/"><img src="assets/badges/contact/portfolio.svg" width="105" height="30" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/shadman-rahman-offical17/"><img src="assets/badges/contact/linkedin.svg" width="100" height="30" alt="LinkedIn"></a>
+  <a href="https://www.kaggle.com/shadmanrahman1"><img src="assets/badges/contact/kaggle.svg" width="90" height="30" alt="Kaggle"></a>
+  <a href="mailto:official.shadmanrahman@gmail.com"><img src="assets/badges/contact/email.svg" width="81" height="30" alt="Email"></a>
 </p>
 
 <img src="assets/decor/infinity.svg" width="100%" alt="">
@@ -89,8 +89,8 @@ I’m a **Biomedical Engineering undergraduate at Khulna University of Engineeri
 ## GitHub statistics
 
 <p align="center">
-  <img src="assets/activity/public-repos.svg" width="350" alt="Public GitHub repository count, stars received, and forks">
-  <img src="assets/activity/languages.svg" width="350" alt="Most used languages by source size across public repositories">
+  <img src="assets/activity/public-repos.svg?v=limitless" width="350" alt="Public GitHub repository count, stars received, and forks">
+  <img src="assets/activity/languages.svg?v=limitless" width="350" alt="Most used languages by source size across public repositories">
 </p>
 
 ## Pac-Man contribution graph
@@ -99,8 +99,8 @@ I’m a **Biomedical Engineering undergraduate at Khulna University of Engineeri
   <summary>Play the contribution animation</summary>
   <br>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity/pacman-contribution-graph-dark.svg">
-    <img src="assets/activity/pacman-contribution-graph.svg" width="100%" alt="Pac-Man animation on my GitHub contribution calendar">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/activity/pacman-contribution-graph-dark.svg?v=limitless">
+    <img src="assets/activity/pacman-contribution-graph.svg?v=limitless" width="100%" alt="Pac-Man animation on my GitHub contribution calendar">
   </picture>
   <p><sub>Generated daily with <a href="https://github.com/abozanona/pacman-contribution-graph">pacman-contribution-graph</a>.</sub></p>
 </details>
