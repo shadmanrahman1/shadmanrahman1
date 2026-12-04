@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 26" aria-hidden="true">
+  <defs>
+    <linearGradient id="rail"><stop stop-color="#2563EB" stop-opacity="0"/><stop offset=".28" stop-color="#2563EB"/><stop offset=".5" stop-color="#22D3EE"/><stop offset=".72" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></linearGradient>
+  </defs>
+  <style>@media (prefers-reduced-motion: reduce) { .motion { display: none; } }</style>
+  <path d="M0 13h397m46 0h397" stroke="url(#rail)" stroke-opacity=".7"/>
+  <path d="M419 13c-6-8-16-8-16 0s10 8 16 0 17-8 17 0-11 8-17 0Z" fill="none" stroke="#2563EB" stroke-width="1.5"/>
+  <path class="motion" d="M419 13c-6-8-16-8-16 0s10 8 16 0 17-8 17 0-11 8-17 0Z" fill="none" stroke="#8B5CF6" stroke-width="4" opacity=".25">
+    <animate attributeName="opacity" values=".15;.55;.15" dur="4s" repeatCount="indefinite"/>
+  </path>
+  <g class="motion" fill="none" stroke="url(#rail)" stroke-dasharray="35 362" opacity=".72">
+    <path d="M0 13h397"><animate attributeName="stroke-dashoffset" values="35;-397" dur="6s" repeatCount="indefinite"/></path>
+    <path d="M840 13H443"><animate attributeName="stroke-dashoffset" values="35;-397" dur="6s" repeatCount="indefinite"/></path>
+  </g>
+</svg>

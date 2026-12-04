@@ -7,7 +7,7 @@ from html import escape
 from pathlib import Path
 
 OUTPUT = Path(__file__).resolve().parents[1] / "assets" / "activity"
-COLORS = ("#70e6cf", "#66b6ed", "#9ab4ff", "#f1c886", "#cfaddf")
+COLORS = ("#22D3EE", "#60A5FA", "#8B5CF6", "#BAA1FF", "#9BE7FC")
 
 
 def get_json(endpoint, *options):
@@ -24,7 +24,7 @@ def language_sizes(repo):
     return get_json(f"repos/{repo['full_name']}/languages")
 
 
-def svg_text(x, y, value, size=15, color="#c9e3ea", anchor="start", weight=400):
+def svg_text(x, y, value, size=15, color="#C2D2FA", anchor="start", weight=400):
     return (
         f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}" '
         f'font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>'
@@ -36,9 +36,9 @@ def card(filename, title, description, content):
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 235" role="img" aria-labelledby="title desc">',
         f'<title id="title">{escape(title)}</title>',
         f'<desc id="desc">{escape(description)}</desc>',
-        '<rect x=".5" y=".5" width="439" height="234" rx="15" fill="#0b1c2b" stroke="#315363"/>',
+        '<rect x=".5" y=".5" width="439" height="234" rx="15" fill="#0B1428" stroke="#395189"/>',
         '<g font-family="Arial, Helvetica, sans-serif">',
-        svg_text(24, 38, title, size=21, color="#edfbfd", weight=700),
+        svg_text(24, 38, title, size=21, color="#F0F5FF", weight=700),
         *content,
         "</g>",
         "</svg>",
@@ -56,9 +56,9 @@ def render_repo_card(repos):
     for index, (label, value) in enumerate(metrics):
         y = 105 + 42 * index
         content.extend([
-            f'<path d="M24 {y + 12}H416" stroke="#284452"/>',
+            f'<path d="M24 {y + 12}H416" stroke="#283C68"/>',
             svg_text(24, y, label),
-            svg_text(416, y, value, size=21, color="#70e6cf", anchor="end", weight=700),
+            svg_text(416, y, value, size=21, color="#22D3EE", anchor="end", weight=700),
         ])
     description = ". ".join(f"{label}: {value}" for label, value in metrics)
     card("public-repos.svg", "Public GitHub activity", description, content)
@@ -80,7 +80,7 @@ def render_language_card(repos):
             content.append(f'<rect x="{x:.2f}" y="82" width="{width:.2f}" height="7" fill="{COLORS[index]}"/>')
             x += width
         if x < 415.99:
-            content.append(f'<rect x="{x:.2f}" y="82" width="{416 - x:.2f}" height="7" fill="#405866"/>')
+            content.append(f'<rect x="{x:.2f}" y="82" width="{416 - x:.2f}" height="7" fill="#3B4C77"/>')
         for index, (language, size) in enumerate(top):
             y = 114 + 24 * index
             content.extend([

@@ -7,6 +7,7 @@ on:
       - .github/workflows/profile-activity.yml
       - scripts/render_stats.py
       - scripts/render_contributions.mjs
+      - scripts/contribution_theme.mjs
       - package-lock.json
   schedule:
     - cron: '37 2 * * *'

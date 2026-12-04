@@ -1,5 +1,6 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { ArcadeRenderer } from "pacman-contribution-graph";
+import { styleContributionGraph } from "./contribution_theme.mjs";
 
 const output = new URL("../assets/activity/", import.meta.url);
 await mkdir(output, { recursive: true });
@@ -22,7 +23,7 @@ async function render(theme) {
   if (!svg?.trimStart().startsWith("<svg")) {
     throw new Error(`No contribution SVG generated for ${theme}`);
   }
-  return svg;
+  return styleContributionGraph(svg, theme);
 }
 
 const light = await render("github");
