@@ -1,0 +1,7 @@
+{
+  "name": "shadmanrahman1-profile-assets",
+  "private": true,
+  "dependencies": {
+    "pacman-contribution-graph": "5.5.2"
+  }
+}
