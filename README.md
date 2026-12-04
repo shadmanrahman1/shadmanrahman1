@@ -86,27 +86,6 @@ I’m a **Biomedical Engineering undergraduate at Khulna University of Engineeri
 
 <img src="assets/decor/infinity.svg" width="100%" alt="">
 
-## GitHub statistics
-
-<p align="center">
-  <img src="assets/activity/public-repos.svg?v=limitless" width="350" alt="Public GitHub repository count, stars received, and forks">
-  <img src="assets/activity/languages.svg?v=limitless" width="350" alt="Most used languages by source size across public repositories">
-</p>
-
-## Pac-Man contribution graph
-
-<details>
-  <summary>Play the contribution animation</summary>
-  <br>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/activity/pacman-contribution-graph-dark.svg?v=limitless">
-    <img src="assets/activity/pacman-contribution-graph.svg?v=limitless" width="100%" alt="Pac-Man animation on my GitHub contribution calendar">
-  </picture>
-  <p><sub>Generated daily with <a href="https://github.com/abozanona/pacman-contribution-graph">pacman-contribution-graph</a>.</sub></p>
-</details>
-
-<img src="assets/decor/infinity.svg" width="100%" alt="">
-
 ## Research & collaboration
 
 I’m open to **research collaborations, research internships, AI/ML engineering roles, and graduate research opportunities**. If you’re working on biomedical imaging, physiological sensing, or research software, [get in touch](mailto:official.shadmanrahman@gmail.com).
