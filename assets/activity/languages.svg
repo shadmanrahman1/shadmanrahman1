@@ -5,9 +5,9 @@
 <g font-family="Arial, Helvetica, sans-serif">
 <text x="24" y="38" font-size="21" fill="#edfbfd" font-weight="700" text-anchor="start">Most used languages</text>
 <text x="24" y="65" font-size="13" fill="#c9e3ea" font-weight="400" text-anchor="start">By source size across public repositories</text>
-<rect x="24.00" y="82" width="330.17" height="7" fill="#70e6cf"/>
-<rect x="354.17" y="82" width="60.91" height="7" fill="#66b6ed"/>
-<rect x="415.08" y="82" width="0.62" height="7" fill="#9ab4ff"/>
+<rect x="24.00" y="82" width="330.16" height="7" fill="#70e6cf"/>
+<rect x="354.16" y="82" width="60.91" height="7" fill="#66b6ed"/>
+<rect x="415.07" y="82" width="0.63" height="7" fill="#9ab4ff"/>
 <rect x="415.70" y="82" width="0.17" height="7" fill="#f1c886"/>
 <rect x="415.87" y="82" width="0.12" height="7" fill="#cfaddf"/>
 <rect x="415.99" y="82" width="0.01" height="7" fill="#405866"/>
