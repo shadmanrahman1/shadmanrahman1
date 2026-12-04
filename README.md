@@ -62,27 +62,61 @@ I’m a **Biomedical Engineering undergraduate at Khulna University of Engineeri
 - **First Runner-up in Poster Presentation, Calibration 2.0** · SmartCPET with Team Meditronics. [Award evidence](https://shadmanrahman.site/#achievements)
 - **KUET Career Club** · Public speaking, event coordination, and student engagement. [Campus activities](https://shadmanrahman.site/#experience)
 
-## Technical skills
+## My tech universe
 
-**Machine learning & computer vision**
-
-<p>
-  <img src="assets/badges/skills/python.svg" width="64" height="24" alt="Python">
-  <img src="assets/badges/skills/pytorch.svg" width="74" height="24" alt="PyTorch">
-  <img src="assets/badges/skills/opencv.svg" width="78" height="24" alt="OpenCV">
-  <img src="assets/badges/skills/yolo.svg" width="58" height="24" alt="YOLO">
-  <img src="assets/badges/skills/scikit-learn.svg" width="93" height="24" alt="scikit-learn">
-</p>
-
-**AI systems & engineering**
+### AI & computer vision
 
 <p>
-  <img src="assets/badges/skills/fastapi.svg" width="74" height="24" alt="FastAPI">
-  <img src="assets/badges/skills/qdrant.svg" width="67" height="24" alt="Qdrant">
-  <img src="assets/badges/skills/docker.svg" width="69" height="24" alt="Docker">
-  <img src="assets/badges/skills/git.svg" width="45" height="24" alt="Git">
-  <img src="assets/badges/skills/rag.svg" width="51" height="24" alt="RAG">
+  <img src="assets/badges/tech/python.svg" width="89" height="28" alt="Python">
+  <img src="assets/badges/tech/pytorch.svg" width="98" height="28" alt="PyTorch">
+  <img src="assets/badges/tech/tensorflow.svg" width="121" height="28" alt="TensorFlow">
+  <img src="assets/badges/tech/opencv.svg" width="89" height="28" alt="OpenCV">
+  <img src="assets/badges/tech/yolo.svg" width="85" height="28" alt="YOLOv8">
+  <img src="assets/badges/tech/scikit-learn.svg" width="126" height="28" alt="scikit-learn">
+  <img src="assets/badges/tech/numpy.svg" width="84" height="28" alt="NumPy">
+  <img src="assets/badges/tech/pandas.svg" width="89" height="28" alt="pandas">
 </p>
+
+### LLMs & retrieval
+
+<p>
+  <img src="assets/badges/tech/rag.svg" width="65" height="28" alt="RAG">
+  <img src="assets/badges/tech/langchain.svg" width="106" height="28" alt="LangChain">
+  <img src="assets/badges/tech/hugging-face.svg" width="130" height="28" alt="Hugging Face">
+  <img src="assets/badges/tech/qdrant.svg" width="89" height="28" alt="Qdrant">
+</p>
+
+### Web & dashboards
+
+<p>
+  <img src="assets/badges/tech/typescript.svg" width="118" height="28" alt="TypeScript">
+  <img src="assets/badges/tech/react.svg" width="81" height="28" alt="React">
+  <img src="assets/badges/tech/nextjs.svg" width="94" height="28" alt="Next.js">
+  <img src="assets/badges/tech/tailwind-css.svg" width="126" height="28" alt="Tailwind CSS">
+  <img src="assets/badges/tech/streamlit.svg" width="109" height="28" alt="Streamlit">
+</p>
+
+### Backend & deployment
+
+<p>
+  <img src="assets/badges/tech/fastapi.svg" width="94" height="28" alt="FastAPI">
+  <img src="assets/badges/tech/postgresql.svg" width="118" height="28" alt="PostgreSQL">
+  <img src="assets/badges/tech/appwrite.svg" width="105" height="28" alt="Appwrite">
+  <img src="assets/badges/tech/docker.svg" width="89" height="28" alt="Docker">
+  <img src="assets/badges/tech/git.svg" width="61" height="28" alt="Git">
+  <img src="assets/badges/tech/vercel.svg" width="85" height="28" alt="Vercel">
+</p>
+
+### Biomedical & embedded
+
+<p>
+  <img src="assets/badges/tech/arduino.svg" width="94" height="28" alt="Arduino">
+  <img src="assets/badges/tech/raspberry-pi.svg" width="130" height="28" alt="Raspberry Pi">
+  <img src="assets/badges/tech/ecg.svg" width="65" height="28" alt="ECG">
+  <img src="assets/badges/tech/spo2.svg" width="69" height="28" alt="SpO₂">
+</p>
+
+<!-- Technology brand marks sourced from Simple Icons (https://simpleicons.org/). -->
 
 <img src="assets/decor/infinity.svg" width="100%" alt="">
 
