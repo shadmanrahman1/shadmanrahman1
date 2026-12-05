@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://shadmanrahman.site/"><img src="assets/hero/limitless-learning.svg" width="100%" alt="Limitless Learning. Shadman Rahman. Biomedical AI, Machine Learning, and AI Systems. Research Beyond Boundaries."></a>
+  <a href="https://shadmanrahman.site/"><img src="assets/hero/limitless-learning.svg" width="100%" alt="Limitless Learning. Shadman Rahman. Biomedical AI, Generative Models, and AI Systems. Research Beyond Boundaries."></a>
 </p>
 
 <p align="center">
