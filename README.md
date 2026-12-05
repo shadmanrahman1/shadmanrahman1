@@ -22,26 +22,22 @@
 
 I’m a **Biomedical Engineering undergraduate at Khulna University of Engineering & Technology (KUET)** in Bangladesh. I build machine learning systems for imaging, physiological sensing, and document retrieval. I’m interested in how to evaluate these systems and make experiments reproducible.
 
-## Research interests
-
-- **Medical imaging** · MRI, ultrasound, diffusion models, cross-modal synthesis and registration
-- **Biomedical sensing** · Physiological signals, sensors, and monitoring prototypes
-- **Computer vision** · Object detection, multi-object tracking, and model evaluation
-- **AI systems** · LLMs, retrieval-augmented generation, model routing, and agent workflows
-
-## Current research
-
-- **Biomedical imaging** · Exploring image synthesis and alignment across imaging modalities, with an emphasis on reproducible evaluation.
-- **Physiological monitoring** · Prototyping ECG and SpO₂ sensing for cardiopulmonary monitoring. [SmartCPET project overview](https://shadmanrahman.site/#smartcpet)
-
 <img src="assets/decor/infinity.svg" width="100%" alt="">
 
 ## Featured projects
 
+### Public research & engineering tools
+
 <p align="center">
-  <a href="https://shadmanrahman.site/#smartcpet"><img src="https://shadmanrahman.site/assets/images/projects/smartcpet-prototype-system-optimized.jpg" width="46%" alt="SmartCPET prototype hardware with ECG and SpO₂ sensors"></a>
-  <a href="https://github.com/shadmanrahman1/visdrone-tracking"><img src="https://shadmanrahman.site/assets/images/projects/visdrone-tracking-sample.jpg" width="46%" alt="VisDrone aerial footage annotated with object tracks"></a>
+  <a href="https://github.com/shadmanrahman1/Second_brain"><img src="assets/projects/second-brain.svg" width="384" alt="Second Brain. Local research workspace for PDFs, citations and project memory."></a>
+  <a href="https://github.com/shadmanrahman1/GPU_COMPUTE_PILOT"><img src="assets/projects/computepilot.svg" width="384" alt="ComputePilot. Hardware-aware PyTorch benchmarks with repeatability and quality checks."></a>
 </p>
+<p align="center">
+  <a href="https://github.com/shadmanrahman1/rust-harness"><img src="assets/projects/rust-harness.svg" width="384" alt="Rust Harness. Local orchestration for coding agents. Independent Rust port of Omnigent."></a>
+  <a href="https://github.com/shadmanrahman1/CAD_MCP"><img src="assets/projects/cadforge.svg" width="384" alt="CADForge. Parametric CAD for FreeCAD with numerical geometry checks. Alpha."></a>
+</p>
+
+[Second Brain v0.1.0](https://github.com/shadmanrahman1/Second_brain/releases/tag/v0.1.0) · [Rust Harness preview](https://github.com/shadmanrahman1/rust-harness/releases/tag/v0.24.0-preview.1) · [All public repositories](https://github.com/shadmanrahman1?tab=repositories&type=public)
 
 ### Biomedical AI
 
@@ -53,9 +49,24 @@ I’m a **Biomedical Engineering undergraduate at Khulna University of Engineeri
 - **[VisDrone Tracking](https://github.com/shadmanrahman1/visdrone-tracking)** · Aerial detection and tracking with YOLOv8s and ByteTrack. [Evaluation results](https://github.com/shadmanrahman1/visdrone-tracking/tree/main/outputs/metrics/eval)
 - **[Multiple Disease Prediction](https://github.com/shadmanrahman1/Multiple-Disease-Prediction-System)** · Educational machine learning prototype built with Streamlit.
 
-### AI systems
+<p align="center">
+  <a href="https://shadmanrahman.site/#smartcpet"><img src="https://shadmanrahman.site/assets/images/projects/smartcpet-prototype-system-optimized.jpg" width="46%" alt="SmartCPET prototype hardware with ECG and SpO₂ sensors"></a>
+  <a href="https://github.com/shadmanrahman1/visdrone-tracking"><img src="https://shadmanrahman.site/assets/images/projects/visdrone-tracking-sample.jpg" width="46%" alt="VisDrone aerial footage annotated with object tracks"></a>
+</p>
 
-- **[Second Brain](https://shadmanrahman.site/#systems)** · Self-hosted workspace for document retrieval and AI model routing.
+<img src="assets/decor/infinity.svg" width="100%" alt="">
+
+## Research interests
+
+- **Medical imaging** · MRI, ultrasound, diffusion models, cross-modal synthesis and registration
+- **Biomedical sensing** · Physiological signals, sensors, and monitoring prototypes
+- **Computer vision** · Object detection, multi-object tracking, and model evaluation
+- **AI systems** · LLMs, retrieval-augmented generation, model routing, and agent workflows
+
+## Current research
+
+- **Biomedical imaging** · Exploring image synthesis and alignment across imaging modalities, with an emphasis on reproducible evaluation.
+- **Physiological monitoring** · Prototyping ECG and SpO₂ sensing for cardiopulmonary monitoring. [SmartCPET project overview](https://shadmanrahman.site/#smartcpet)
 
 ## Honors & achievements
 
